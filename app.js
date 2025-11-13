@@ -92,13 +92,31 @@ console.log('  fizzbuzz:', fizzbuzz);
 
 
 //ex 13
-
 const numArrays = [
 	[100, 5, 23],
 	[15, 21, 72, 9],
 	[45, 66],
 	[7, 81, 90]
-];
+]
+let numList= numArrays
+console.log('Exercise 13 result:', numList);
+
+//ex 14
+let num = numList[2][1]
+
+console.log('Exercise 14 result:', num);
+
+
+// ex 15
+total=0
+for (let i = 0; i < numArrays.length; i++) {
+  for (let j = 0; j < numArrays[i].length; j++) {
+    
+    (total+=numArrays[i][j]); // Accesses each individual element
+      
+  }
+}
+console.log('Exercise 15 result:\n', total);
 
 
 
